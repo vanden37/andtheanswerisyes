@@ -47,3 +47,7 @@ bash curl -X POST http://127.0.0.1:3001/chat ^
 create requirements.txt
 
 create Dockerfile
+
+docker build -t groq-backend .
+
+docker run -p 8000:8000 groq-backend
