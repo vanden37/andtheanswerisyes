@@ -10,6 +10,7 @@ Build a simple web interface that uses Groq LLM API.
 
 ### 1. Setup project structure
 my-llm-app/
+
   backend/
     .venv/
     main.py
@@ -44,4 +45,5 @@ bash curl -X POST http://127.0.0.1:3001/chat ^
 ### 1. Initial steps
 
 create requirements.txt
+
 create Dockerfile
