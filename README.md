@@ -42,5 +42,6 @@ bash curl -X POST http://127.0.0.1:3001/chat ^
 ## Go Docker
 
 ### 1. Initial steps
+
 create requirements.txt
 create Dockerfile
