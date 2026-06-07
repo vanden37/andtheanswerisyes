@@ -23,6 +23,7 @@ python -m pip install fastapi uvicorn requests python-dotenv
 
 ### 2. Create GROQ API key
 https://console.groq.com/keys
+
 create .env file inside your groq-backend folder and specify this in the file
 GROQ_API_KEY=your_key_here
 
