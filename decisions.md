@@ -9,3 +9,9 @@
 - free tier
 - low latency
 - OpenAI-compatible API
+
+## Why Docker
+
+- API backend
+- external AI service
+- cloud deployment (Azure planned)
