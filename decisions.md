@@ -3,8 +3,6 @@
 - faster to prototype
 - better Python ecosystem for AI
 
----
-
 ## Why Groq
 - free tier
 - low latency
