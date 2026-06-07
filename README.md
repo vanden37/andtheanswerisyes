@@ -29,7 +29,7 @@ GROQ_API_KEY=your_key_here
 
 ### 3. Create main.py
 
-### 4: Run server
+### 4. Run server
 uvicorn main:app --reload --port 3001
 
 ### 5. Test it with 
@@ -38,3 +38,9 @@ cmd Invoke-RestMethod -Uri "http://127.0.0.1:3001/chat" -Method Post -ContentTyp
 bash curl -X POST http://127.0.0.1:3001/chat ^
   -H "Content-Type: application/json" ^
   -d "{\"message\":\"Explain AI in simple terms\"}"
+
+## Go Docker
+
+### 1. Initial steps
+create requirements.txt
+create Dockerfile
